@@ -5,7 +5,7 @@ An AI-powered insurance data quality and intelligence platform combining data en
 ---
 
 ## Table of Contents
-
+- [Live Demo](#live-demo)
 - [Overview](#overview)
 - [Key Features](#key-features)
   - [Data Quality Management](#data-quality-management)
@@ -28,7 +28,23 @@ An AI-powered insurance data quality and intelligence platform combining data en
 - [Disclaimer](#disclaimer)
 - [Author](#author)
 
+
 ---
+## 🚀 Live Demo
+
+Explore the deployed INSUREAI application:
+
+### [👉 Launch INSUREAI – Live Application](https://insureai-agentic-insurance-data-quality-intelligence.streamlit.app/)
+
+The live demo allows you to explore the platform's key capabilities, including:
+
+- **Data Quality Management:** Explore data validation results and identified data quality issues.
+- **Claims Investigation:** Investigate insurance claims against policy information.
+- **Fraud Detection:** Explore potential fraud indicators and suspicious claim records.
+- **Ask INSUREAI:** Interact with insurance data using natural-language questions.
+- **Interactive Dashboard:** Explore analytical results and visualisations.
+
+*Note: This is a portfolio demonstration. The application uses demonstration data and is intended for evaluation and educational purposes.*
 
 ## Overview
 
@@ -91,6 +107,7 @@ Users can:
 - Interact with the Ask INSUREAI assistant.
 - View analytical information through dashboard visualisations.
 
+---
 ## Technology Stack
 
 | Category | Technologies |
